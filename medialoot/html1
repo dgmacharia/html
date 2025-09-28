@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chase Landing Page Template Preview</title>
+    <style>
+        /*
+         * Frame - A simple frame for live previews
+         *
+         * Copyright (c) 2012 Medialoot (medialoot.com)
+         *
+         * Author: Michael Reimer
+         *
+         * This CSS was originally sourced from: https://medialoot.com/preview/frame/frame.css
+         */
+
+        body {
+            margin: 0;
+            padding: 0;
+            overflow: hidden;
+            font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+            font-size: 13px;
+            color: #333;
+            background: #eee;
+        }
+
+        .live-preview-bar {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 40px;
+            background: #222;
+            border-bottom: 1px solid #000;
+            z-index: 9999;
+        }
+
+        .live-preview-bar a {
+            text-decoration: none;
+        }
+
+        .live-preview-bar .logo {
+            float: left;
+            margin: 10px 0 0 10px;
+        }
+
+        .live-preview-bar .buttons {
+            float: right;
+            margin: 10px 10px 0 0;
+        }
+
+        .live-preview-bar .buttons img {
+            margin-left: 10px;
+        }
+
+        .live-preview-bar .social-links {
+            float: right;
+            margin: 10px 20px 0 0;
+            height: 20px;
+            line-height: 20px;
+        }
+
+        .live-preview-bar .social-links iframe {
+            vertical-align: top;
+        }
+
+        #frame {
+            position: absolute;
+            top: 41px; /* Height of the bar + border */
+            left: 0;
+            width: 100%;
+            height: calc(100% - 41px); /* Adjust height dynamically */
+            border: none;
+            background: #fff;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="live-preview-bar">
+        <a href="https://medialoot.com/"><img src="https://medialoot.com/preview/frame/logo.png" alt="back to site" class="logo" /></a>
+
+        <div class="social-links">
+            <!-- Facebook Like Button -->
+            <iframe src="//www.facebook.com/plugins/like.php?href=http%3A%2F%2Fmedialoot.com%2Fitem%2Fchase-landing-page-template%2F&amp;send=false&amp;layout=button_count&amp;width=450&amp;show_faces=false&amp;action=like&amp;colorscheme=light&amp;font&amp;height=21" scrolling="no" frameborder="0" style="border:none; overflow:hidden; width:90px; height:21px; padding-top: 0px;" allowTransparency="true"></iframe>
+
+            <!-- Twitter Share Button -->
+            <div style="margin-right: -20px; margin-top:-5px ; display: inline-block;">
+                <a href="https://twitter.com/share" class="twitter-share-button" data-url="https://medialoot.com/item/chase-landing-page-template/" data-text="Chase Landing Page Template" data-via="medialoot">Tweet</a>
+                <script>
+                    !function(d,s,id){var js,fjs=d.getElementsByTagName(s)[0];if(!d.getElementById(id)){js=d.createElement(s);js.id=id;js.src="//platform.twitter.com/widgets.js";fjs.parentNode.insertBefore(js,fjs);}}(document,"script","twitter-wjs");
+                </script>
+            </div>
+        </div>
+
+        <div class="buttons">
+            <a href="https://medialoot.com/item/chase-landing-page-template/"><img src="https://medialoot.com/preview/frame/get-item.png" alt="download this item" class="get-item"/></a>
+            <a href="https://medialoot.com/preview/chase/index.html"><img src="https://medialoot.com/preview/frame/remove-frame.png" alt="remove frame" class="remove-frame" /></a>
+        </div>
+    </div>
+
+    <iframe src="https://medialoot.com/preview/chase/index.html" id="frame" width="100%" height="100%" frameborder="0"></iframe>
+
+   
+</body>
+</html>
